@@ -1,0 +1,8 @@
+{
+  "name": "mortgage-crm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mortgage CRM prototype served as its own Railway service",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
